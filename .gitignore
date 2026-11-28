@@ -1,0 +1,25 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated large media, TTS audio & simulation caches
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.npy
+*.npz
+cache/
+narration/
+previews/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
